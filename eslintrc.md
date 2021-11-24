@@ -6,3 +6,5 @@ https://cn.eslint.org/docs/rules/prefer-const
 rules: {
  "prefer-const": "off",
 ```
+
+https://eslint.org/docs/rules/arrow-parens
